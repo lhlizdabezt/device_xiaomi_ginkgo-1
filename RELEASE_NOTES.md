@@ -1,16 +1,7 @@
-# Line-Free Visual Safety Pass - 2026-06-02
+# Redmi Note 8 product and sensor configuration
 
-## Scope
+December 20, 2026
 
-This release refreshes `device_xiaomi_ginkgo-1` SVG visuals for English-facing GitHub portfolio review.
+The [notakbuzz device tree fork](https://github.com/notakbuzz/device_xiaomi_ginkgo) now traces the Redmi Note 8 product configuration to its sensor interface. The attached diagram identifies the product, board settings, and service declaration.
 
-## Changes
-
-- Replaced line-based SVG motion with card-based, line-free visual layouts.
-- Kept SVG text English and ASCII-safe.
-- Removed connector-line, dashed-line, dotted-line and scan-line patterns from generated visual assets.
-- Preserved the repository description, topics, source files and release-backed evidence model.
-
-## Review Context
-
-The updated visuals are designed for GitHub README rendering, mobile review and HR or engineering portfolio screening.
+This documentation update leaves the device tree unchanged. No firmware was built, flashed, or tested. The original per-file notices remain in place.
